@@ -1,0 +1,21 @@
+Skill,Industry_Demand_Score
+Python,88
+C/C++,74
+Java,67
+SQL,80
+Data Structures & Algorithms,78
+Machine Learning,82
+Deep Learning,70
+TensorFlow,70
+PyTorch,83
+Docker,95
+Kubernetes,83
+AWS/GCP/Azure,62
+Spark,81
+Airflow,61
+DBT,83
+MLOps,89
+LLMs/Prompt Engineering,97
+Tableau/PowerBI,61
+Git/CI-CD,80
+Data Visualization,92
